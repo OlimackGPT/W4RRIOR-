@@ -1,0 +1,2 @@
+import Layout from '@/components/Layout';import SimpleTable from '@/components/SimpleTable';import { creators } from '@/lib/sampleData';
+export default function Creators(){return <Layout><h2 className='text-2xl mb-4'>Creator CRM</h2><SimpleTable title='creators' data={creators} columns={['creator_name','platform','niche','country','followers','campaign_status','brand_fit','priority_score','source_url','confidence_score']}/></Layout>}

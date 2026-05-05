@@ -1,0 +1,3 @@
+import Layout from '@/components/Layout';
+const rules=[['catalog funding','Strong catalog revenue and mature track stability','medium','Share data room and term range'],['distribution','Early growth with low infrastructure','low','Intro distribution ops partner'],['publishing/admin','Unclear publishing status','high','Run rights audit then introduce admin']];
+export default function PartnerMatch(){return <Layout><h2 className='text-2xl mb-4'>Partner Match Engine</h2><div className='space-y-3'>{rules.map(r=><div key={r[0]} className='bg-zinc-900 border border-zinc-800 rounded p-3'><p className='text-emerald-300'>{r[0]}</p><p>{r[1]}</p><p>Risk: {r[2]}</p><p>Next action: {r[3]}</p></div>)}</div></Layout>}

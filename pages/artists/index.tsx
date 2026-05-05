@@ -1,0 +1,2 @@
+import Layout from '@/components/Layout';import SimpleTable from '@/components/SimpleTable';import { artists } from '@/lib/sampleData';
+export default function Artists(){return <Layout><h2 className='text-2xl mb-4'>Artist CRM</h2><SimpleTable title='artists' data={artists} columns={['artist_name','country','genre','monthly_listeners','deal_status','partner_fit','priority_score','source_url','confidence_score']}/></Layout>}

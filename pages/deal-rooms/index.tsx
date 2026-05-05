@@ -1,0 +1,2 @@
+import Layout from '@/components/Layout';
+export default function DealRooms(){return <Layout><h2 className='text-2xl mb-4'>Deal Room</h2><div className='grid md:grid-cols-2 gap-3'>{['artist profile','metrics','contacts','catalog analysis','partner fit','outreach history','notes','next action','documents placeholder'].map(s=><div key={s} className='bg-zinc-900 border border-zinc-800 p-3 rounded capitalize'>{s}</div>)}</div></Layout>}

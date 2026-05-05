@@ -1,0 +1,2 @@
+import Layout from '@/components/Layout';import SimpleTable from '@/components/SimpleTable';import { contacts } from '@/lib/sampleData';
+export default function Contacts(){return <Layout><h2 className='text-2xl mb-4'>Contact Finder (Compliance-first)</h2><p className='text-zinc-400 mb-3 text-sm'>Manual and CSV only. No scraping or platform bypassing. Store source URL and confidence score.</p><SimpleTable title='contacts' data={contacts} columns={['contact_name','contact_type','company_or_artist','email','source_url','confidence_score','verified','needs_review']}/></Layout>}
