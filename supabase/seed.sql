@@ -1,0 +1,3 @@
+insert into artists (artist_name,country,genre,monthly_listeners,deal_status,partner_fit,priority_score,source_url,confidence_score) values ('Nova Lane','US','Pop',210000,'active','catalog funding',92,'https://open.spotify.com',88);
+insert into creators (creator_name,platform,niche,country,followers,campaign_status,brand_fit,priority_score,source_url,confidence_score) values ('PixelRae','Twitch','Gaming','US',120000,'prospecting','tech',85,'https://twitch.tv',80);
+insert into partners (company_name,category,country,partner_type,status,contact_email) values ('Duetti-like Capital','music finance','US','catalog funding','active','deals@example.com');

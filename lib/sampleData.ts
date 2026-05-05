@@ -1,0 +1,5 @@
+import { Artist, Contact, Creator, Partner } from './types';
+export const artists: Artist[] = [{ id: 'a1', artist_name: 'Nova Lane', country: 'US', genre: 'Pop', monthly_listeners: 210000, followers: 95000, deal_status: 'active', partner_fit: 'catalog funding', priority_score: 92, manager_email: 'mgmt@nova.com', source_url: 'https://open.spotify.com', confidence_score: 88 }];
+export const creators: Creator[] = [{ id: 'c1', creator_name: 'PixelRae', platform: 'Twitch', niche: 'Gaming', country: 'US', followers: 120000, campaign_status: 'prospecting', brand_fit: 'tech', priority_score: 85, source_url: 'https://twitch.tv', confidence_score: 80 }];
+export const partners: Partner[] = [{ id: 'p1', company_name: 'Duetti-like Capital', category: 'music finance', country: 'US', partner_type: 'catalog funding', status: 'active', contact_email: 'deals@duetti.example' }];
+export const contacts: Contact[] = [{ id: 'ct1', contact_name: 'Alex Manager', contact_type: 'manager', company_or_artist: 'Nova Lane', email: 'alex@nova.com', source_url: 'https://linkedin.com', confidence_score: 75, verified: false, needs_review: true }];

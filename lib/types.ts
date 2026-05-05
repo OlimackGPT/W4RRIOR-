@@ -1,0 +1,4 @@
+export type Artist = { id: string; artist_name: string; country: string; genre: string; monthly_listeners: number; followers: number; deal_status: string; partner_fit: string; priority_score: number; manager_email?: string; source_url?: string; confidence_score?: number; notes?: string; };
+export type Creator = { id: string; creator_name: string; platform: string; niche: string; country: string; followers: number; campaign_status: string; brand_fit: string; priority_score: number; source_url?: string; confidence_score?: number; notes?: string; };
+export type Partner = { id: string; company_name: string; category: string; country: string; partner_type: string; status: string; contact_email?: string; notes?: string; };
+export type Contact = { id: string; contact_name: string; contact_type: string; company_or_artist: string; email: string; source_url: string; confidence_score: number; verified: boolean; needs_review: boolean; notes?: string; };
